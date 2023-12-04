@@ -11,7 +11,7 @@ $\LaTeX$ for documentation and guide. Using python and R may depend on the proje
 
 ## Projects lists
 
-1. [**Project-1: Series Expansion, Interpolation, and Curve Fitting**](https://github.com/SuhasPK/My-Computational-Physics/tree/main/Project-1)
+1. [**Project-1: Series Expansion, Interpolation, and Curve Fitting**](https://github.com/SuhasPK/My-Computational-Physics/wiki/Project%E2%80%901)
    - Taylor series
    - Interpolation, Splines, curve fitting
    - Error calculations
